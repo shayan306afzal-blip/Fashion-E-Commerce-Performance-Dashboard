@@ -9,7 +9,7 @@ An interactive Power BI dashboard designed to track, analyze, and visualize reta
 * **Category Breakdown:** Interactive donut chart analyzing product count distributions.
 
 ## Dashboard Preview
-![Dashboard Preview](dashboard-screenshot.png)
+![Dashboard Preview](dashboard.png)
 
 ## Files in this Repository
 * `cleaned_Data.xlsx`: The cleaned dataset used for this analysis.
